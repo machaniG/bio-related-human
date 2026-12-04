@@ -1,0 +1,18 @@
+# .gitignore for flat layout
+raw-data/*.fastq.gz
+qc-output/
+human_transcriptome_index/
+gencode.v50.transcripts.fa.gz
+salmon-counts/
+#gene-counts/
+deseq-results/
+trimmed-data/
+logs/
+*.log/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor
+.DS_Store

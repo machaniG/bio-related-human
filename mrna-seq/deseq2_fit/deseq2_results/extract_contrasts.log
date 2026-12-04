@@ -1,0 +1,9 @@
+2026-07-16 13:29:42,487 - INFO - Loading saved model from deseq2_fit/fitted_dds_anndata.pkl
+2026-07-16 13:29:42,512 - INFO - Model coefficients: ['Intercept', 'genotype[T.Y537S]', 'treatment[T.shPR]', 'genotype[T.Y537S]:treatment[T.shPR]']
+2026-07-16 13:29:42,514 - INFO - Processing contrast: WT_shPR_vs_shGFP
+2026-07-16 13:29:42,514 - INFO - Processing contrast: mutant_vs_WT_shGFP
+2026-07-16 13:29:42,514 - INFO - Processing contrast: interaction
+2026-07-16 13:29:42,514 - INFO - Processing contrast: mutant_shPR_vs_shGFP
+2026-07-16 13:29:42,514 - INFO - Processing contrast: mutant_vs_WT_shPR
+2026-07-16 13:29:47,526 - INFO - mutant_vs_WT_shPR | tested=26905 | significant=2282 | up=1258 | down=1024
+2026-07-16 13:29:47,527 - INFO - Saved all contrast results to deseq2_fit/deseq2_results

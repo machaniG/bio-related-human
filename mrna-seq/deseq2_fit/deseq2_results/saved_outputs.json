@@ -1,0 +1,32 @@
+{
+  "WT_shPR_vs_shGFP": {
+    "all": "deseq2_fit/deseq2_results/WT_shPR_vs_shGFP.csv",
+    "significant": "deseq2_fit/deseq2_results/WT_shPR_vs_shGFP.significant.csv",
+    "up": "deseq2_fit/deseq2_results/WT_shPR_vs_shGFP.up.csv",
+    "down": "deseq2_fit/deseq2_results/WT_shPR_vs_shGFP.down.csv"
+  },
+  "mutant_vs_WT_shGFP": {
+    "all": "deseq2_fit/deseq2_results/mutant_vs_WT_shGFP.csv",
+    "significant": "deseq2_fit/deseq2_results/mutant_vs_WT_shGFP.significant.csv",
+    "up": "deseq2_fit/deseq2_results/mutant_vs_WT_shGFP.up.csv",
+    "down": "deseq2_fit/deseq2_results/mutant_vs_WT_shGFP.down.csv"
+  },
+  "interaction": {
+    "all": "deseq2_fit/deseq2_results/interaction.csv",
+    "significant": "deseq2_fit/deseq2_results/interaction.significant.csv",
+    "up": "deseq2_fit/deseq2_results/interaction.up.csv",
+    "down": "deseq2_fit/deseq2_results/interaction.down.csv"
+  },
+  "mutant_shPR_vs_shGFP": {
+    "all": "deseq2_fit/deseq2_results/mutant_shPR_vs_shGFP.csv",
+    "significant": "deseq2_fit/deseq2_results/mutant_shPR_vs_shGFP.significant.csv",
+    "up": "deseq2_fit/deseq2_results/mutant_shPR_vs_shGFP.up.csv",
+    "down": "deseq2_fit/deseq2_results/mutant_shPR_vs_shGFP.down.csv"
+  },
+  "mutant_vs_WT_shPR": {
+    "all": "deseq2_fit/deseq2_results/mutant_vs_WT_shPR.csv",
+    "significant": "deseq2_fit/deseq2_results/mutant_vs_WT_shPR.significant.csv",
+    "up": "deseq2_fit/deseq2_results/mutant_vs_WT_shPR.up.csv",
+    "down": "deseq2_fit/deseq2_results/mutant_vs_WT_shPR.down.csv"
+  }
+}
